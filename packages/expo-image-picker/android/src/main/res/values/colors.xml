@@ -7,4 +7,5 @@
     <color name="expoCropToolbarActionTextColor">#000000</color> <!-- Black text -->
     <color name="expoCropBackButtonIconColor">#000000</color> <!-- Black back button -->
     <color name="expoCropBackgroundColor">#ffffff</color> <!-- White background -->
+    <!--  -->
 </resources>
